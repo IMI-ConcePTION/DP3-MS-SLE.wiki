@@ -8,7 +8,9 @@ Each step of the project is documented in a separate Statistical Analysis Plan (
 
 ### 1. Identifying MS and SLE in Health Care Databases
 
-The most recent release of the script operationalising this step is available [here](https://github.com/IMI-ConcePTION/DP3-MS-SLE/releases). A computational graph that represent the sequence of transofrmations executed by the script is available [here](https://imi-conception.github.io/DP3-MS-SLE/). The data models of all the intermediate and final datasets are available [here](https://drive.google.com/drive/folders/1icJTyswKb6jX1AQ7-4WcCIeRrg0byTCI).
+The most recent release of the script operationalising this step is available [here](https://github.com/IMI-ConcePTION/DP3-MS-SLE/releases). A computational graph that represents the sequence of transformations executed by the script is available [here](https://imi-conception.github.io/DP3-MS-SLE/). 
+
+The data models of all the intermediate and final datasets are available [here](https://drive.google.com/drive/folders/1icJTyswKb6jX1AQ7-4WcCIeRrg0byTCI).
 
 ### 2. Drug utilization
 
