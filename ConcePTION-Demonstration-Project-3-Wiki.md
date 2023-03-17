@@ -8,7 +8,7 @@ Each step of the project is documented in a separate Statistical Analysis Plan (
 
 ### 1. Identifying MS and SLE in Health Care Databases
 
-The SAP if this step is separated in two documents: [at this link](https://docs.google.com/document/d/1s_qcXNQZNQnm_LAnLxBg14GGhCo-UpgA/edit) the SAP for MS, and [at this link](https://docs.google.com/document/d/1Sshv0tu1778ufPpTw2rQDFOQzi_YSUeF/edit) the SAP for SLE.
+The SAP of this step is separated in two documents: [at this link](https://docs.google.com/document/d/1s_qcXNQZNQnm_LAnLxBg14GGhCo-UpgA/edit) the SAP for MS, and [at this link](https://docs.google.com/document/d/1Sshv0tu1778ufPpTw2rQDFOQzi_YSUeF/edit) the SAP for SLE.
 
 The most recent release of the script operationalising this step is available [here](https://github.com/IMI-ConcePTION/DP3-MS-SLE/releases). A computational graph that represents the sequence of transformations executed by the script is available [here](https://imi-conception.github.io/DP3-MS-SLE/). 
 
