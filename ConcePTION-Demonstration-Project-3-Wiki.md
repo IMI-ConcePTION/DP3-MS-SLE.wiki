@@ -1,6 +1,8 @@
 ## Introduction
 
 This is the wiki describing the scripts that enact the Demonstration Project 3 of the ConcePTION Project: "Novel statistics to handle rare diseases and small sample sizes using Bayesian techniques: Application to Multiple Sclerosis (MS) and Systemic Lupus Erythematosus (SLE) in pregnancy". The study is registered in the EU PAS Register [at this link](https://www.encepp.eu/encepp/viewResource.htm?id=43421).
+
+The full documentation of the code is available at [this link](https://imi-conception.github.io/DP3-MS-SLE/)
  
 ## Steps of the project
 
